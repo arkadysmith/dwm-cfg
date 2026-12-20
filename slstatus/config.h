@@ -56,7 +56,6 @@ static const char unknown_str[] = "n/a";
  *                                                     thermal zone on FreeBSD
  *                                                     (tz0, tz1, etc.)
  * uid                 UID of current user             NULL
- * up                  interface is running            interface name (eth0)
  * uptime              system uptime                   NULL
  * username            username of current user        NULL
  * vol_perc            OSS/ALSA volume in percent      mixer file (/dev/mixer)
@@ -66,5 +65,11 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
-	{ datetime, "%s",           "%F %T" },
-};
+	{ cpu_perc, "^c#ff6b6b^ 󰻠 ^c#FFFFFF^%s%% ", NULL },
+	{ ram_perc, "^c#4fc3f7^ 󰍛 ^c#FFFFFF^%s%% ", NULL },
+	{ disk_perc, "^c#ffc107^ 󰋊 ^c#FFFFFF^%s%% ", "/" },
+	/*{ battery_perc, "^^ 󰁹%s%^^", "BAT0" },*/
+	/*{ wifi_perc, "^^ 󰖩 %s%^^", "wlan0" },*/
+	{ datetime, "^c#80bfff^ 󰸗 ^c#FFFFFF^%s ", "%a %b %-d" },
+	{ datetime, "^c#9c27b0^ 󰥔 ^c#FFFFFF^%s  ", "%-l:%M %p" },
+	};
