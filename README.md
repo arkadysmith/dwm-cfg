@@ -1,1 +1,1 @@
-my config for dwm etc.
+my config for dwm, slstatus etc.
