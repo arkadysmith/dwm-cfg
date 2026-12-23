@@ -1,1 +1,1 @@
-config for dwm, slstatus etc.
+config for dwm, st etc.
